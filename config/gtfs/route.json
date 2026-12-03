@@ -2,12 +2,23 @@
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
     "default_route_long_name_enabled": true,
+    "route_long_name_cleaners": [
+        {
+            "regex":"(\\s*-\\s+|\\s+-\\s*)",
+            "replacement": " - ",
+            "comment": "Normalize spacing around dashes"
+        }
+    ],
     "direction_finder_enabled": true,
     "direction_headsign_cleaners": [
         {
+            "regex":"(\\s*-\\s+|\\s+-\\s*)",
+            "replacement": " - ",
+            "comment": "Normalize spacing around dashes"
+        },
+        {
             "comment": "Keep only after last ' - '",
             "regex": " - .*$"
-            
         }
     ],
     "trip_headsign_remove_via": true,
@@ -20,11 +31,21 @@
     ],
      "trip_headsign_cleaners": [
         {
+            "regex":"(\\s*-\\s+|\\s+-\\s*)",
+            "replacement": " - ",
+            "comment": "Normalize spacing around dashes"
+        },
+        {
             "regex": "^.* - ",
             "comment": "Remove everything before the last ' - '"
         }
     ],
     "stop_name_cleaners": [
+        {
+            "regex":"(\\s*-\\s+|\\s+-\\s*)",
+            "replacement": " - ",
+            "comment": "Normalize spacing around dashes"
+        },
         {
             "regex": "^((?:(?! - )[\\s\\S])*)(\\s+-\\s+)(.+)$",
             "replacement": "$1: $3"
