@@ -32,7 +32,7 @@
 1202554,'','Saint-Laurent-D''Olt: Centre',44.44814,3.11252,0,2015336145
 1202577,'','St-Martin-De-Lenne: Mairie',44.43260,2.96269,0,2015336210
 1202621,'','St-Saturnin-De-Lenne: Ctr',44.42259,3.01556,0,2015337010
-1202689,'','Rodez: Gare SNCF / Routière',44.36257,2.58056,0,2015337204
+1202689,'','Rodez: Gare SNCF / Routière',44.36253,2.58214,0,2015337204
 1202748,'','St-Geniez Olt & Aubrac: Rue Nationale',44.46306,2.97321,0,2015338040
 1203073,'','Sévérac Aveyron: Lapanouse Séverac',44.33532,3.03168,0,2015361192
 1203092,'','Sévérac Aveyron: Abri Recoules Prévinquière',44.34103,2.96747,0,2015361253
@@ -120,7 +120,6 @@
 4803251,'','St-Chély-D''Apcher: Gare Sncf',44.80128,3.27164,0,554681703
 4803252,'','Clermont-Ferrand: Gare Sncf',45.77879,3.09958,0,554681704
 4803253,'','Esclanèdes: Gare Sncf',44.47388,3.34608,0,554681705
-4803255,'','Barjac: Gare Sncf N88',44.49946,3.41112,0,554681707
 4803257,'','Chadenet: Chadenet Village',44.51764,3.63430,0,554681709
 4803258,'','Allenc: Gare Sncf',44.54155,3.66374,0,554681710
 4803260,'','Mont Lozère & Goulet: Sncf Chasserades',44.55442,3.83937,0,554681733
